@@ -1,0 +1,14 @@
+{
+  "name":"@xyzhhhh2077/dsh-relay",
+  "version":"0.3.2",
+  "description":"Hand off DSH chat text and selected project files to a separate workspace over OpenSSH SFTP.",
+  "repository":{"type":"git","url":"git+https://github.com/xyzhhhh2077/dsh-relay.git"},
+  "license":"UNLICENSED",
+  "private":true,
+  "type":"module",
+  "engines":{"dsh":"0.3.0-rc.2 || 0.3.0-rc.3"},
+  "exports":{".":"./index.js","./client":"./client.js","./locale/*.json":"./locale/*.json","./icon":"./icon.svg"},
+  "files":["index.js","client.js","import.mjs","source.mjs","transport.mjs","parcel.mjs","cordis.patch.yml","locale/*.json","icon.svg","README.md"],
+  "scripts":{"test":"node --test test/*.test.mjs"},
+  "dsh":{"bundle":{"patch":"./cordis.patch.yml"},"client":{"platform":"web","immediately":true,"inject":["@deepseek-ai/dsh-client-ui-conversation"]}}
+}

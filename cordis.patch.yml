@@ -1,0 +1,4 @@
+- insert:
+    - id: local-dsh-relay
+      name: '@xyzhhhh2077/dsh-relay'
+      config: {}
